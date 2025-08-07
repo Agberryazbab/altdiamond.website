@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Account Dashboard</title>
+  <style>
+
+  </style>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multi-Box Dashboard</title> 
+  <div class="menu-btn" onclick="togglemainmenu()">☰</div>
+  <div class="main-menu" id="main-menu" display="flex">
+        <h4><a href="products.html">Product</a></h4>
+         <div class="dropdown">
+          <h4><a href="#">Services &#9662;</a></h4>
+        <div class="dropdown-content">
+           <a href="clothdesigns.html">BerryElainebrand</a>
+           <a href="crypto.html">BerryExchange</a>
+           <a href="furniture.html">Furniture</a>
+        </div>
+        <h4><a href="Registration.html">Register</a></h4>
+        <h4><a href="Login.html">Login</a></h4>
+        <h4><a href="About.html">About Us</a></h4>
+        <h4><a href="Contact.html">Contact Us</a></h4>
+        </div>
+        <script>
+     function toggleMainMenu() {
+      const menu = document.getElementById("mainMenu");
+      menu.style.display = menu.style.display === "block" ? "none" : "block";
+    }
+         window.onclick = function(event) {
+      if (!event.target.matches('.menu-btn') && !event.target.matches('.submenu-btn')) {
+        document.getElementById("mainMenu").style.display = "none";
+      }
+    }
+   </script>
+  </div>
+
+
+</head>
+<body>
+  <h2>My Dashboard</h2>
+   <div class="dashboard-box" style="width: 60%; height: 300px;">
+      <div class="dashboard-title">
+        <label>Account Balance</label>
+        <input type="text" id="balance" value="1000.00">
+        <label for="currency"></label>
+        <select>
+         <option value="USD">$ USD</option>
+         <option value="EUR">€ EUR</option>
+         <option value="GBP">£ GBP</option>
+         <option value="NGN">₦ NGN</option>
+       </select>
+     </div>
+     <div class="wallet-actions">
+       <button>Buy</button>
+       <button>Sell</button>
+       <button>Send</button>
+       <button>Receive</button>
+     </div>
+   </div>
+  </div>
+  <script>
+    const balanceInput = document.getElementById("balance");
+    const currencySelect = document.getElementById("currency");
+
+    currencySelect.addEventListener("change", () => {
+      const selectedCurrency = currencySelect.value;
+      let symbol = "";
+
+      switch (selectedCurrency) {
+        case "USD":
+          symbol = "$";
+          break;
+        case "EUR":
+          symbol = "€";
+          break;
+        case "GBP":
+          symbol = "£";
+          break;
+        case "NGN":
+          symbol = "₦";
+          break;
+      }
+
+      // Format balance with new currency symbol
+      const rawValue = parseFloat(balanceInput.value.replace(/[^\d.-]/g, ''));
+      balanceInput.value = symbol + " " + rawValue.toFixed(2);
+    });
+   </script>
+  <div>
+      <script defer src="https://www.livecoinwatch.com/static/lcw-widget.js"></script> <div class="livecoinwatch-widget-5" lcw-base="USD" lcw-color-tx="#999999" lcw-marquee-1="coins" lcw-marquee-2="movers" lcw-marquee-items="10" ></div>
+      </div>
+      
+      <div class="dashboard-box">
+
+      </div>
+      <br>
+      <div class="dashboard-box">
+
+      </div>
+      <br>
+       <div class="dashboard-box" styl>
+             <img src="https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/43345102421/original/5r8_zDRco8RuYLn6H-Blx1DsT46QMBPv9w.png?1659016377" alt="usdt logo" width="50" height="50">
+             <h2>USDT</h2>
+             <p>Tron(Trc20)</p>
+             </div>
+             <div style="float:right"><h2>Balance: 500.00</h2></div>
+        </div>
+      <br>
+      <div class="dashboard-box">
+
+      </div>
+      <br>
+      <div class="dashboard-box">
+
+      </div>
+      <br>
+      <div class="dashboard-box">
+
+      </div>
+      <br>
+ </body>
+</html> 
